@@ -1,0 +1,1 @@
+Welcome to the six_degrees_of_freedom_rigid_body_dynamics wiki!
